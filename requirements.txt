@@ -1,0 +1,5 @@
+pandas==3.1.1
+seaborn==0.13.2
+jupyterlab==4.5.1
+statsmodels
+scikit-learn
